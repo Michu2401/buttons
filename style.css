@@ -1,0 +1,125 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.first {
+    background-color: #fff;
+    border: solid 1px #bfc4bf;
+    height: 48px;
+    width: 144px;
+    font-size: 20px;
+    transition: all 0.25s ease-in-out, opacity 0.15s ease-in-out;
+    opacity: 40%;
+    margin: 8px;
+}
+
+.first:hover {
+    border: solid 1px #2bbd26;
+    border-radius: 24px;
+    opacity: 100%;
+    transform: scale(1.2);
+    margin: 16px;
+}
+
+.secound {
+    background-color: #fff;
+    border: solid 1px #bfc4bf;
+    height: 48px;
+    width: 144px;
+    font-size: 20px;
+    opacity: 40%;
+    margin: 8px;
+    transition: all 0.25s ease-in-out, opacity 0.15s ease-in-out;
+}
+
+.secound:hover {
+    opacity: 100%;
+    background-color: #662f94;
+    border-radius: 24px;
+    border: solid 1px #472167;
+    color: #ffffff;
+    transform: scale(1.2);
+    margin: 16px;
+}
+
+.third {
+    background-color: #fff;
+    border: solid 1px #bfc4bf;
+    height: 48px;
+    width: 144px;
+    font-size: 20px;
+    opacity: 40%;
+    position: relative;
+    overflow: hidden;
+    z-index: 0;
+    transition: all 0.15s ease-in-out, opacity 0.15s ease-in-out;
+    margin: 8px;
+}
+
+.third::before {
+    inset: 0;
+    z-index: -1;
+    content: ' ';
+    background-color: #0dabcf;
+    transform: scale(0);
+    transition: all 0.25s ease-in-out;
+    position: absolute;
+    transform-origin: center;
+    border-radius: 24px;
+}
+
+.third:hover {
+    opacity: 100%;
+    border-radius: 24px;
+    transform: scale(1.2);
+    margin: 16px;
+}
+
+.third:hover::before {
+    transform: scale(1);
+}
+
+.fourth {
+    width: 144px;
+    height: 48px;
+    background-color: #fff;
+    border: solid 1px #bfc4bf;
+    opacity: 40%;
+    font-size: 20px;
+    position: relative;
+    overflow: hidden;
+    z-index: 0;
+    transition: all 0.25s ease-in-out, opacity 0.15s ease-in-out;
+    margin: 8px;
+}
+
+.fourth:hover {
+    opacity: 100%;
+    transform: scale(1.2);
+    margin: 16px;
+    border-radius: 24px;
+}
+
+.fourth::before {
+    content: ' ';
+    background-color: #14bb8e;
+    transform: scale(0);
+    z-index: -1;
+    position: absolute;
+    transform-origin: bottom;
+    transition: all 0.25s ease-in-out;
+    inset: 0;
+    border-radius: 24px;
+}
+
+.fourth:hover::before {
+    transform: scale(1);
+}
